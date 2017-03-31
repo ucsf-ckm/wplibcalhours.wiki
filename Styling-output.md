@@ -9,9 +9,7 @@ The generated markup provides the following CSS classes on elements that can be 
 - The table itself receives the `wplibcalhours` class
 - The row containing today's hours receives the `today` class
 
-```html
-
-### Example
+## Example
 
 Zebra-striped rows, with bold text on today's ours for emphasis, and the dates shown in the second column italicized for no apparently good reason.
 
