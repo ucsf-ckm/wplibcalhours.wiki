@@ -38,15 +38,15 @@ The markup:
 The applied CSS:
 
 ```css
-.wplibcalhours .today {
+.wplibcalhours .today { /* emphasize today's hours */
     font-weight: bolder;
 }
 
-.wplibcalhours tbody td:nth-child(2) {
+.wplibcalhours tbody td:nth-child(2) { /* minor emphasis on date column */
     font-style: italic;
 }
 
-.wplibcalhours tbody tr:nth-child(2n+1) {
+.wplibcalhours tbody tr:nth-child(2n+1) { /* zebra striping */
     background: #eee;
 }
 ```
