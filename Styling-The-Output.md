@@ -2,7 +2,7 @@
 
 Opening hours are displayed as a three-column HTML table. 
 
-Each seven-day block of opening hours is grouped inside a `<tbody>` block.
+Each seven-day block of opening hours is grouped inside a `<tbody>` element.
 
 If applicable, the table footer contains pagination links.
 
