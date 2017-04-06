@@ -28,7 +28,7 @@ Zebra-striped rows, with bold text on today's hours, and the dates shown in the 
 
 Pagination links are padded and reduced in size. 
 
-[[/images/styling_table_example1.png]]
+[[/images/styling_table_example.png]]
 
 
 The markup:
