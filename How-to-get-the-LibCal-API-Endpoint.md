@@ -7,4 +7,4 @@
 6. Press the **Generate Code/Preview** button.
 7. Copy and pate the generated **Embed Code**.
 
-![screenshot of LibCal admin UI](/images/libcal.png)
+[[/images/libcal.png]]
